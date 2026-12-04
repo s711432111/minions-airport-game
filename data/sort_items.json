@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "note": "安檢關卡「行李分類」小遊戲的物品。每個物品的答案都出自已查證題目的來源（見 ref 欄位對應的題號）。",
+  "verified_on": "2026-12-01"
+ },
+ "bins": {"carry": "隨身行李", "check": "託運行李", "ban": "不能帶上飛機"},
+ "items": [
+  {"id": "it1", "icon": "🔋", "name": "行動電源（100Wh 以下）", "bin": "carry", "why": "行動電源只能隨身攜帶，禁止託運；每人最多 2 個，飛行中不能使用或充電。", "ref": "bg1、sc3", "src": "https://udn.com/news/story/7266/9571250"},
+  {"id": "it2", "icon": "🔋🔋", "name": "備用鋰電池", "bin": "carry", "why": "備用鋰電池和行動電源一樣禁止託運，只能隨身攜帶。", "ref": "bg1", "src": "https://udn.com/news/story/7266/9571250"},
+  {"id": "it3", "icon": "🌀", "name": "鋰電池充電手持風扇", "bin": "carry", "why": "市售充電式手持風扇多半使用鋰電池，必須隨身攜帶，不能託運。", "ref": "bg4", "src": "https://health.tvbs.com.tw/life/364215"},
+  {"id": "it4", "icon": "🛂", "name": "護照和現金", "bin": "carry", "why": "重要文件與貴重物品放隨身行李，避免託運時遺失或延誤。", "ref": "bg2", "src": "https://www.nownews.com/news/6884054"},
+  {"id": "it5", "icon": "svg:lighter", "name": "一般打火機（1 個）", "bin": "carry", "why": "傳統打火機（非藍焰防風款）限隨身攜帶 1 個，不能託運。", "ref": "bg9", "src": "https://supertaste.tvbs.com.tw/hot/355047"},
+  {"id": "it6", "icon": "🧴", "name": "200ml 的乳液", "bin": "check", "why": "隨身液體單瓶不能超過 100ml，超過的要放託運行李。", "ref": "sc1", "src": "https://udn.com/news/story/7266/9571250"},
+  {"id": "it7", "icon": "✂️", "name": "剪刀、指甲剪", "bin": "check", "why": "剪刀、美工刀、指甲剪等刀剪類物品要放進託運行李。", "ref": "bg7", "src": "https://supertaste.tvbs.com.tw/hot/355047"},
+  {"id": "it8", "icon": "🤳", "name": "收合後超過 60 公分的自拍棒", "bin": "check", "why": "管徑 1 公分以上且收合後超過 60 公分的自拍棒，必須放進託運行李。", "ref": "bg8", "src": "https://supertaste.tvbs.com.tw/hot/355047"},
+  {"id": "it9", "icon": "svg:torch", "name": "藍焰防風打火機", "bin": "ban", "why": "藍焰防風打火機不論隨身或託運都禁止。", "ref": "sc5、bg9", "src": "https://supertaste.tvbs.com.tw/hot/355047"},
+  {"id": "it10", "icon": "🧯", "name": "防狼噴霧劑", "bin": "ban", "why": "防狼噴霧劑不論隨身或託運都禁止帶上飛機。", "ref": "sc5", "src": "https://supertaste.tvbs.com.tw/hot/355047"},
+  {"id": "it11", "icon": "🔌", "name": "鉛酸電池手持風扇", "bin": "ban", "why": "不符合 IATA 規範的鉛酸電池，隨身或託運都禁止。", "ref": "bg5", "src": "https://health.tvbs.com.tw/life/364215"},
+  {"id": "it12", "icon": "⚡", "name": "超過 160Wh 的大型行動電源", "bin": "ban", "why": "行動電源超過 160Wh 禁止攜帶；100 到 160Wh 需要航空公司同意。", "ref": "sc4", "src": "https://health.tvbs.com.tw/life/364215"}
+ ]
+}

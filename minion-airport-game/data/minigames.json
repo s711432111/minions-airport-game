@@ -1,0 +1,34 @@
+{
+ "meta": {"note": "免稅店購物車與登機證小遊戲的資料；規則都出自已查證題目的來源（ref 為對應題號）。", "verified_on": "2026-12-01"},
+ "shop": {
+  "story": "假裝你旅行結束、要回台灣了！幫家人挑 3 樣以上的伴手禮，購物車要能順利通過台灣海關喔。",
+  "min_items": 3,
+  "rules": [
+   {"id": "meat", "text": "含火腿、香腸、肉鬆等肉類成分的製品，手提或託運都禁止帶回台灣；查獲疫區豬肉製品首次罰 20 萬元。", "ref": "df2", "src": "https://www.nownews.com/news/6878534"},
+   {"id": "alcohol", "limit": 1, "text": "年滿 20 歲的旅客，酒類免稅額度是 1 公升（不限瓶數），超過要申報繳稅。", "ref": "df3", "src": "https://web.customs.gov.tw/taipei/singlehtml/148?cntId=cus2_99961_148"},
+   {"id": "tobacco", "limit": 200, "text": "年滿 20 歲的旅客，捲菸免稅額度是 200 支（1 條），超過要申報繳稅。", "ref": "df3", "src": "https://web.customs.gov.tw/taipei/singlehtml/148?cntId=cus2_99961_148"},
+   {"id": "age", "age": 20, "text": "菸酒免稅額只適用年滿 20 歲的旅客；未滿 20 歲不能攜帶菸酒。", "ref": "df3", "src": "https://web.customs.gov.tw/taipei/singlehtml/148?cntId=cus2_99961_148"}
+  ],
+  "items": [
+   {"id": "s1", "icon": "🥃", "name": "威士忌", "spec": "700ml", "kind": "alcohol", "amount": 0.7},
+   {"id": "s2", "icon": "🍷", "name": "紅酒", "spec": "750ml", "kind": "alcohol", "amount": 0.75},
+   {"id": "s3", "icon": "🍶", "name": "清酒", "spec": "300ml", "kind": "alcohol", "amount": 0.3},
+   {"id": "s4", "icon": "🚬", "name": "香菸", "spec": "1 條 200 支", "kind": "tobacco", "amount": 200},
+   {"id": "s5", "icon": "🍫", "name": "巧克力禮盒", "spec": "", "kind": "ok"},
+   {"id": "s6", "icon": "🍪", "name": "餅乾禮盒", "spec": "", "kind": "ok"},
+   {"id": "s7", "icon": "🧸", "name": "玩偶", "spec": "", "kind": "ok"},
+   {"id": "s8", "icon": "💄", "name": "保養品組", "spec": "", "kind": "ok"},
+   {"id": "s9", "icon": "🥓", "name": "火腿禮盒", "spec": "", "kind": "meat"},
+   {"id": "s10", "icon": "🌭", "name": "香腸", "spec": "", "kind": "meat"},
+   {"id": "s11", "icon": "🥫", "name": "肉鬆罐", "spec": "", "kind": "meat"}
+  ]
+ },
+ "boarding": {
+  "airports": {"japan": ["東京", "NRT"], "korea": ["首爾", "ICN"], "thailand": ["曼谷", "BKK"], "vietnam": ["胡志明市", "SGN"], "singapore": ["新加坡", "SIN"], "usa": ["洛杉磯", "LAX"], "uk": ["倫敦", "LHR"], "australia": ["雪梨", "SYD"], "china": ["上海", "PVG"], "hkmo": ["香港", "HKG"]},
+  "rules": [
+   {"id": "board", "text": "登機證和機場電子告示牌都會標示登機門；也要留意告示牌上的最新狀態與廣播。", "ref": "gt3", "src": "https://www.nownews.com/news/2479375"},
+   {"id": "time", "text": "以全日空（ANA）為例，最晚要在起飛前 30 分鐘結束購物、用餐並前往登機門；起飛前 10 分鐘還沒到登機門可能無法登機。", "ref": "ANA 官網", "src": "https://www.ana.co.jp/zh/tw/travel-information/boarding-procedures/"},
+   {"id": "zone", "text": "桃園機場的登機門分成 A、B、C、D 區，再細分數字，例如 B7 就在 B 區。", "ref": "gt1", "src": "https://www.nownews.com/news/2479375"}
+  ]
+ }
+}
